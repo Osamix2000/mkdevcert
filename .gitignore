@@ -1,0 +1,43 @@
+# 生成された証明書・秘密鍵
+.ssl/
+*.crt
+*.key
+*.csr
+*.srl
+*.pem
+*.der
+*.p7b
+*.p7c
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# OpenSSL / 証明書関連の一時ファイル
+*.serial
+*.serial.old
+*.attr
+*.attr.old
+index.txt
+index.txt.old
+newcerts/
+
+# バックアップ
+*.bak
+*.bak.*
+*.old
+*.tmp
+*.tmp.*
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# 環境ファイル
+.env
+.env.*
